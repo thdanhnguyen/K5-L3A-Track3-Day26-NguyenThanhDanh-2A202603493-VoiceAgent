@@ -2,7 +2,7 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm): Nguyễn Thành Danh
+- Họ tên và MSSV (hoặc tên nhóm): Nguyễn Thành Danh - 2A202603493
 - Lớp (L3A / L3B): L3A
 - Domain đã chọn: Tư vấn khóa học Tiếng Anh cho Trung tâm
 
